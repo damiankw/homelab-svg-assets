@@ -2545,9 +2545,15 @@
             "guidelines": "https://brand.plex.tv"
         },
         {
-            "path": "./assets/podcastindex.svg",
+            "path": "./assets/pocket-id.svg",
             "name": "Podcast Index",
             "source": "https://podcastindex.org/",
+            "guidelines": ""
+        },
+        {
+            "path": "./assets/podcastindex.svg",
+            "name": "Pocket ID",
+            "source": "https://github.com/pocket-id/pocket-id",
             "guidelines": ""
         },
         {
