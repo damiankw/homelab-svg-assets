@@ -1093,6 +1093,12 @@
             "guidelines": "https://about.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/"
         },
         {
+            "path": "./assets/glances.svg",
+            "name": "Glances",
+            "source": "https://github.com/nicolargo/glances/blob/develop/docs/_static/glances-responsive-webdesign.png",
+            "guidelines": ""
+        },
+        {
             "path": "./assets/gluetun.svg",
             "name": "Gluetun",
             "source": "https://github.com/qdm12/gluetun/blob/master/doc/logo.svg",
